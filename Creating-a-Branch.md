@@ -51,7 +51,8 @@ git checkout -b chore/docker-setup
 ## Branch Naming Rules
 
 - Use lowercase words separated by hyphens.
-- Start with a category: `feature/`, `fix/`, `docs/`, `refactor/`, or `chore/`.
+- Start with the contirbutor's first name in smallcaps followed by a / followed by a category:  `feature/`, `fix/`, `docs/`, `refactor/`, or `chore/`.
+- For example: `atanu/feature/pdf-summary` or `atanu/create-repo`
 - Keep names short but specific.
 - Match the issue scope.
 - Avoid names like `changes`, `work`, `stuff`, or `update`.
