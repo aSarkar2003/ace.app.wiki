@@ -349,48 +349,5 @@ Vercel is the primary frontend/application deployment platform; the Python servi
        └──────────────┘
 ```
 
-## Alternatives
 
-| Area | Selected | Alternative | Reason |
-|---|---|---|---|
-| Frontend | Next.js | React/Vite | Next.js provides a complete production framework |
-| UI | Magic UI | Other UI libraries | Magic UI fits the desired ACE visual direction |
-| Backend | FastAPI | Django/NestJS | Better fit for Python AI/document workloads |
-| DB | PostgreSQL | MongoDB | Relational model better fits ACE |
-| DB platform | Supabase | Self-hosted PostgreSQL | Lower operational overhead |
-| ORM | SQLAlchemy | Prisma/Drizzle | Natural fit for Python |
-| API | REST | GraphQL | Simpler initial architecture |
-| AI | OpenAI abstraction | Direct SDK usage | Avoids provider lock-in |
-| PDF | PyMuPDF | Other PDF frameworks | Lightweight and effective initial solution |
-| Hosting | Vercel | Self-hosted | Lower deployment complexity |
-| CI/CD | GitHub Actions | Other CI systems | Native GitHub integration |
 
-## Final Decision
-
-The ACE initial technology stack is approved for implementation.
-
-Technology choices should not be repeatedly reopened.
-
-Any future architectural change should be documented as an Architecture Decision Record (ADR).
-
-## Acceptance Criteria
-
-- [x] Frontend framework selected
-- [x] UI framework selected
-- [x] Backend framework selected
-- [x] Database selected
-- [x] Database/Auth hosting selected
-- [x] ORM selected
-- [x] API architecture selected
-- [x] Authentication selected
-- [x] AI integration selected
-- [x] PDF processing selected
-- [x] Docker selected
-- [x] Testing framework selected
-- [x] CI/CD selected
-- [x] Documentation tooling selected
-- [x] Hosting platform selected
-- [x] Alternatives documented
-- [x] Production architecture documented
-
-**Status: READY TO CLOSE**
