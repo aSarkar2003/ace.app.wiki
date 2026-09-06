@@ -1,8 +1,8 @@
 # Commit Guidelines
 
-ACE uses a lightweight conventional commit format.
+ACE uses a lightweight conventional commit format with the below given commit types.
 
-Examples:
+Commit Types and their Examples:
 
 ```text
 feat: add syllabus PDF upload
@@ -20,5 +20,17 @@ chore: update Docker configuration
 - Do not use meaningless messages such as `update`, `changes`, or `stuff`.
 - Commit working logical units where possible.
 - Make sure local verification still passes before pushing.
+>[!NOTE]
+> A commit message is as follows
+> ```shell
+><commit_type>(<scope>):<short_description>
+>```
+> An example being: 
+>```powershell
+>chore(stack): initialize git repo
+>```
+
+>[!TIP]
+> `<scope>` is optional and can be omitted if the exact area which the commit is going to affect is not clear 
 
 Recommended project policy: include the issue number in the Pull Request description rather than forcing every commit message to include it.
