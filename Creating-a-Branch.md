@@ -1,6 +1,6 @@
 # Creating a Branch
 
-Contributors should not normally develop directly on `main`. Create a branch for each issue.
+Contributors should not normally develop directly on `main`. Create a branch **ON YOUR FORK** for each issue.
 
 Before creating a branch:
 
